@@ -1,8 +1,11 @@
 name: Verificar processo
 
+# Agendamento DESLIGADO: o servidor do Ministero (mob.processotelematico.giustizia.it)
+# nao responde nem do Brasil nem de fora (testado 2026-12-30, timeout dos EUA).
+# Para religar, descomente o bloco schedule abaixo.
 on:
-  schedule:
-    - cron: "17 9,15,21 * * *"   # 3x por dia (horario UTC: 06h17, 12h17, 18h17 de Brasilia)
+  # schedule:
+  #   - cron: "17 9,15,21 * * *"   # 3x por dia (06h17, 12h17, 18h17 Brasilia)
   workflow_dispatch:
     inputs:
       teste:
